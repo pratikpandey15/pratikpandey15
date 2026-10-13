@@ -106,7 +106,7 @@ I’m especially interested in VLSI, embedded systems, digital design, and softw
 
 ---
 
-##  Connect with me
+##  Connect
 
 
 
