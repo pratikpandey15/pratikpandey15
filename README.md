@@ -19,31 +19,8 @@
 
 I'm an **Electronics and Computer Science** undergraduate who enjoys working across the full stack of technology, from digital logic and semiconductor devices to software systems and product thinking.
 
-I'm driven by curiosity about how devices work, how systems communicate, and how ideas become real engineering solutions. My focus is on **VLSI, digital design, and embedded systems**, supported by a solid foundation in **software development**, so I can build across both hardware and software.
-
 **Currently:**
-- 🔧 Building RTL projects in Verilog, starting with a timed FSM traffic-light controller
-- 📚 Strengthening my understanding of computer architecture and digital design
-- 🎯 Preparing for internships in VLSI, embedded systems, or software engineering
-
----
-
-## 🎓 Education
-
-| Institution | Degree | Period | Highlights |
-|:---|:---|:---:|:---|
-| **[Your College Name]** | B.E. / B.Tech in Electronics & Computer Science | 20XX – 20XX | CGPA: `X.XX`, Relevant coursework: Digital Electronics, VLSI, Microprocessors |
-
----
-
-## 💼 Experience
-
-| Role | Organization | Period | Work |
-|:---|:---|:---:|:---|
-| **[Role Title]** | [Company / Lab / Club] | [Month Year] – [Month Year] | [One-line summary of impact] |
-
-> Add internships, research work, or leadership roles here. Start each line with a strong action verb.
-
+- WORKING ON PROJECT
 ---
 
 ## 🧠 Core Skills
@@ -103,27 +80,6 @@ I'm driven by curiosity about how devices work, how systems communicate, and how
 
 ---
 
-## 🚀 Featured Projects
-
-<table align="center" width="100%">
-  <tr>
-    <td bgcolor="#10002B" align="left" width="100%">
-      <h3><font color="#FF9E00">🚦 Traffic Light Controller (Verilog)</font></h3>
-      <p><font color="#FFE8D6">A synchronous Moore FSM that cycles GREEN → YELLOW → RED with parameterized timing, a self-checking testbench, and VCD waveform output.</font></p>
-      <p>
-        <img src="https://img.shields.io/badge/Verilog-7209B7?style=flat-square" alt="Verilog" />
-        <img src="https://img.shields.io/badge/Icarus-F72585?style=flat-square" alt="Icarus" />
-        <img src="https://img.shields.io/badge/Status-PASS-FF9E00?style=flat-square" alt="Status" />
-      </p>
-      <p><a href="https://github.com/pratikpandey15/TRAFFIC-LIGHT-CONTROLLER-VERILOG"><img src="https://img.shields.io/badge/View%20Repo-F72585?style=for-the-badge&logo=github&logoColor=white" alt="View repo" /></a></p>
-    </td>
-  </tr>
-</table>
-
-<!-- Duplicate the card above for each new project -->
-
----
-
 ## 📊 GitHub Statistics
 
 <p align="center">
@@ -138,23 +94,6 @@ I'm driven by curiosity about how devices work, how systems communicate, and how
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=pratikpandey15&bg_color=10002B&color=FFE8D6&line=F72585&point=FF9E00&area_color=7209B7&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity" />
 </p>
-
----
-
-## 🏆 Certifications & Achievements
-
-- 📜 **[Certification Name]**: [Issuing Organization], [Year]
-- 🥇 **[Achievement / Competition]**: [Rank or Result], [Year]
-- 💡 **[Hackathon / Workshop]**: [Role or Outcome], [Year]
-
----
-
-## 🎯 Career Goals
-
-- Secure an internship or entry-level role in **VLSI design, RTL development, or embedded systems**
-- Master **SystemVerilog and verification methodologies** (UVM is a long-term goal)
-- Build and deploy a **complete FPGA project** on a board such as Basys 3 or Nexys A7
-- Become a well-rounded engineer who can design hardware and write the software around it
 
 ---
 
