@@ -1,26 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:023047,50:0077B6,100:00B4D8&height=180&section=header&text=Pratik%20Pandey&fontColor=ffffff&fontSize=42&animation=fadeIn&fontAlignY=35" alt="Animated blue header with the name Pratik Pandey" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Electronics+%26+Computer+Science+Student;Digital+Design+%26+VLSI+Enthusiast;Software+Developer;Hardware+%2B+Software+Builder&center=true&width=900&height=100&color=00b4d8&vCenter=true&duration=3000&pause=1000&repeat=true" alt="Animated text describing Pratik's interests" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Electronics%20%7C%20VLSI%20%7C%20Embedded-0F4C75?style=for-the-badge" alt="Focus Badge" />
-  <img src="https://img.shields.io/badge/Interests-Software%20%7C%20Digital%20Design-00B4D8?style=for-the-badge" alt="Interests Badge" />
-  <img src="https://img.shields.io/badge/Open%20to-Collabs%20%26%20Projects-023047?style=for-the-badge" alt="Open to work badge" />
-</p>
-
----
-
-##  About Me
-
-I’m an Electronics and Computer Science undergraduate who enjoys exploring the full spectrum of technology — from digital logic and semiconductors to software systems and product thinking.
-
-My work is driven by curiosity: understanding how devices function, how systems communicate, and how ideas can be translated into real-world solutions with code and engineering.
-
-I’m especially interested in VLSI, embedded systems, digital design, and software development, and I’m building a strong foundation in both hardware and software to become a well-rounded engineer.
+  <img src="software development, and I’m building a strong foundation in both hardware and software to become a well-rounded engineer.
 
 ---
 
@@ -36,7 +15,7 @@ I’m especially interested in VLSI, embedded systems, digital design, and softw
 
 ## Core Skills
 
-<table align="center">
+<table align="
   <tr>
     <td width="50%">
 
