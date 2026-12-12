@@ -14,50 +14,10 @@
 
 ## 👋 About Me
 
-I'm an **Electronics and Computer Science** undergraduate who enjoys working across the full stack of technology, from digital logic and semiconductor devices to software systems and product thinking.
+I'm an **Electronics and Computer Science** undergraduate student who enjoys working across the full stack of technology, from digital logic and semiconductor devices to software systems and product thinking.
 
 **Currently:**
 - WORKING ON PROJECT
-
----
-
-## 🧠 Core Skills
-
-<table align="center" width="100%">
-  <tr>
-    <th align="center" width="50%">
-      <img src="https://img.shields.io/badge/Electronics%20%26%20Hardware-7209B7?style=for-the-badge" alt="Hardware header" />
-    </th>
-    <th align="center" width="50%">
-      <img src="https://img.shields.io/badge/Software%20%26%20Development-F72585?style=for-the-badge" alt="Software header" />
-    </th>
-  </tr>
-  <tr>
-    <td valign="top">
-
-- Semiconductor Devices
-- Digital Electronics
-- Analog Circuits
-- VLSI & Digital Design
-- Verilog / RTL Design
-- Finite State Machines
-- Computer Organization
-- Microprocessors & Microcontrollers
-
-    </td>
-    <td valign="top">
-
-- C++
-- Python
-- HTML & CSS
-- Data Structures & Algorithms
-- Problem Solving
-- Git & GitHub
-- Software Development Lifecycle
-
-    </td>
-  </tr>
-</table>
 
 ---
 
