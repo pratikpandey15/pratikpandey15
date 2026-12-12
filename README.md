@@ -1,6 +1,5 @@
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10002B,50:7209B7,100:F72585&height=200&section=header&text=Pratik%20Pandey&fontColor=FFE8D6&fontSize=48&animation=fadeIn&fontAlignY=38&desc=Electronics%20%26%20Computer%20Science%20Engineer&descAlignY=60&descSize=18&descColor=FF9E00" alt="Pratik Pandey header banner" />
+  <img src="banner.png.jpg" alt="Pratik Pandey header banner" width="100%" />
 </p>
 
 <p align="center">
@@ -21,6 +20,7 @@ I'm an **Electronics and Computer Science** undergraduate who enjoys working acr
 
 **Currently:**
 - WORKING ON PROJECT
+
 ---
 
 ## 🧠 Core Skills
@@ -106,7 +106,7 @@ I'm an **Electronics and Computer Science** undergraduate who enjoys working acr
   <a href="https://github.com/pratikpandey15" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-10002B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="mailto:your.email@example.com">
+  <a href="mailto:pandeypratik425@gmail.com">
     <img src="https://img.shields.io/badge/Email-F72585?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
