@@ -2,9 +2,7 @@
   <img src="banner.png.jpg" alt="Pratik Pandey header banner" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=F72585&center=true&vCenter=true&width=800&lines=Digital+Design+%26+VLSI+Enthusiast;Verilog+%7C+RTL+%7C+FSM+Design;Embedded+Systems+Builder;Software+Developer+%26+Problem+Solver" alt="Typing animation" />
-</p>
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-VLSI%20%7C%20Digital%20Design-7209B7?style=for-the-badge" alt="Focus" />
