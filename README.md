@@ -64,9 +64,7 @@ I'm an **Electronics and Computer Science** undergraduate student who enjoys wor
   <a href="https://github.com/pratikpandey15" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-10002B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="mailto:pandeypratik425@gmail.com">
-    <img src="https://img.shields.io/badge/Email-F72585?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  
 </p>
 
 <p align="center">
