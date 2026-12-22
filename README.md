@@ -31,7 +31,7 @@ I'm an **Electronics and Computer Science** undergraduate student focused on bui
   <img src="https://streak-stats.demolab.com/?user=pratikpandey15&hide_border=true&background=0D1117&ring=FFFFFF&fire=C9D1D9&currStreakLabel=FFFFFF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
 </p>
 
-## 📫 Let's Connect
+## 📫 Lets Connect
 
 <p align="center">
   <a href="https://linkedin.com/in/pratikpandey15" target="_blank">
