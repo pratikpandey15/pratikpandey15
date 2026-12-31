@@ -17,7 +17,7 @@ I'm an **Electronics and Computer Science** undergraduate student focused on bui
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,py,html,css,typescript,verilog,arduino,linux,vercel,bash,git&theme=dark&perline=7" height="260" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,html,css,vscode,typescript,verilog,arduino,linux,vercel,bash,git&theme=dark&perline=7" height="260" alt="Tech Stack Icons" />
 </p>
 
 ## 📊 GitHub Statistics
