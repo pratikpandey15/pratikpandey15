@@ -7,10 +7,8 @@
   <img src="https://img.shields.io/badge/OPEN%20TO-WORK-FFFFFF?style=for-the-badge" height="42" alt="Open to" />
 </p>
 <p align="center">
-  <img src="https://kabelkultur.se" height="42" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=pratikpandey15&label=PROFILE%20VIEWS&color=000000&labelColor=000000&style=for-the-badge" alt="Profile Views" />
 </p>
-
-
 ## 👋 About Me
 
 I'm an **Electronics and Computer Science** undergraduate student focused on building across the full stack of technology, from digital logic and semiconductor devices to clean software systems and product thinking.
