@@ -6,6 +6,9 @@
   <img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20%7C%20DIGITAL%20DESIGN-161B22?style=for-the-badge" height="42" alt="Focus" />
   <img src="https://img.shields.io/badge/OPEN%20TO-WORK-FFFFFF?style=for-the-badge" height="42" alt="Open to" />
 </p>
+<p align="center">
+  <img src="https://komarev.com" alt="Profile Views" />
+</p>
 
 ## 👋 About Me
 
