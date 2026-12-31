@@ -7,8 +7,9 @@
   <img src="https://img.shields.io/badge/OPEN%20TO-WORK-FFFFFF?style=for-the-badge" height="42" alt="Open to" />
 </p>
 <p align="center">
-  <img src="https://komarev.com" alt="Profile Views" />
+  <img src="https://komarev.com" height="42" alt="Profile Views" />
 </p>
+
 
 ## 👋 About Me
 
